@@ -85,3 +85,4 @@ export async function GET() {
 | Date | Changes |
 |------|---------|
 | Initial | Template created with base setup |
+| 2026-03-11 | Created Flutter "mano" app with Firebase Auth + Supabase Storage |
